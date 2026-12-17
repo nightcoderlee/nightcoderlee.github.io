@@ -7,8 +7,8 @@
 <style>
 :root { --bg: #FDF8F3; --surface: #FFFFFF; --ink: #2C2420; --muted: #6B5E57; --accent: #E86F51; --border: #EFE5DC; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
-main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; word-break: keep-all; }
+main { max-width: 780px; margin: 0 auto; padding: 36px 20px 72px; }
 header { margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
 .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 20px; }
 .dot { width: 10px; height: 10px; border-radius: 999px; background: var(--accent); display: inline-block; }
@@ -16,16 +16,13 @@ nav { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 14
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover, nav a.active { color: var(--accent); font-weight: 600; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
-.notice { background: #FFF4EC; border: 1px solid #F6D6C2; color: #7C3F23; border-radius: 12px; padding: 12px 16px; font-size: 14px; margin-bottom: 20px; }
-h1 { font-size: 26px; margin: 0 0 12px; line-height: 1.35; }
-h2 { font-size: 19px; margin: 28px 0 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+.meta { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.35; }
+h2 { font-size: 18px; margin: 28px 0 10px; padding-top: 12px; border-top: 1px solid var(--border); }
 p, li { font-size: 15px; }
 ul, ol { padding-left: 20px; }
 a { color: var(--accent); }
-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
-th, td { border: 1px solid var(--border); padding: 10px; text-align: left; vertical-align: top; }
-th { background: #FAF3EC; font-weight: 600; }
-footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; line-height: 1.6; }
 </style>
 </head>
 <body>
@@ -35,36 +32,50 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: cen
     <nav>
       <a href="/">홈</a>
       <a href="/terms">이용약관</a>
+      <a href="/location-terms">위치기반서비스 약관</a>
       <a href="/privacy">개인정보처리방침</a>
       <a href="/community-guidelines" class="active">커뮤니티 가이드</a>
     </nav>
   </header>
   <div class="card">
-    
-  <h1>둘담 라운지 커뮤니티 가이드</h1>
-  <div class="notice">정식 출시 전 준비본입니다. 정식 출시 시 시행일과 최종 운영 기준을 확정해 갱신합니다.</div>
-  <h2>직접 다녀온 곳을 소개해 주세요</h2>
-  <p>둘담 라운지는 다른 커플의 다음 나들이를 돕는 공간이에요. 직접 본 풍경과 좋았던 순간을 사진 1~10장, 제목 5~30자, 본문 50~1,000자로 나눠 주세요. 한 커플은 같은 장소를 한 번만 추천할 수 있으며 댓글은 하루 30개까지 쓸 수 있어요.</p>
-  <h2>사진과 개인정보 보호</h2>
-  <p>추천 글·댓글에는 작성 당시 라운지 이름이 표시되며 추천 글 사진은 주소를 아는 사람이 열 수 있어요. 다른 사람의 얼굴, 차량 번호, 전화번호, 집 주소, 초대코드, 영수증 개인정보는 올리기 전에 가려 주세요.</p>
-  <h2>금지되는 내용</h2>
-  <ul>
-    <li>가 보지 않은 곳 추천, 허위 정보, 광고·홍보·도배</li>
-    <li>혐오·차별·선정적 표현·폭력, 타인 모욕·괴롭힘</li>
-    <li>개인정보·외부 연락처 유도, 글·사진 도용, 보상 목적의 하트·댓글 몰아주기</li>
-  </ul>
-  <h2>신고·차단 및 제재 기준</h2>
-  <ul>
-    <li>추천 글·댓글·커플 친구의 ‘…’ 메뉴에서 신고하거나 상대 커플을 차단할 수 있어요.</li>
-    <li>서로 다른 3개 커플이 같은 글·댓글을 신고하면 자동으로 숨겨지며 운영자가 24시간 내 검토해 복구 또는 삭제를 확정해요.</li>
-    <li>운영자가 추천 글 3건을 삭제 확정하면 글·댓글 쓰기가 정지되며, 댓글 3건 삭제 확정 시 댓글 쓰기가 정지됩니다. 삭제 확정 시 지급된 게시·등극 보상은 회수돼요.</li>
-  </ul>
-  <h2>문의 및 이의 제기</h2>
-  <p>앱의 ‘나 → 문의하기’ 또는 <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>으로 알려 주세요.</p>
+    <h1>둘담 라운지 커뮤니티 가이드</h1>
+    <p class="meta">최종 개정일: 2026년 12월 17일 · 정보통신망법 제44조의2 및 App Store·Google Play UGC 정책 준수</p>
 
+    <h2>1. 직접 다녀온 따뜻한 장소를 나눠 주세요</h2>
+    <p>둘담 라운지는 연인들이 직접 방문한 데이트 장소를 공유하는 공간입니다. 직접 촬영한 사진 1~10장, 제목 5~30자, 본문 50~1,000자로 진솔한 후기를 남겨 주세요. 한 커플은 같은 장소를 1회만 추천할 수 있으며 댓글은 1일 30개까지 작성할 수 있습니다.</p>
+
+    <h2>2. 공개 범위와 초상권·개인정보 보호</h2>
+    <ul>
+      <li>라운지 추천 글·댓글에는 작성 당시의 <strong>라운지 이름</strong>이 표시되며, 추천 글 사진은 공개 공간에 게시됩니다.</li>
+      <li>타인의 얼굴(동의 없는 초상), 차량 번호판, 전화번호, 집 주소, 초대코드, 영수증·카드 정보 등 개인을 식별할 수 있는 정보는 반드시 가린 뒤 올려 주세요.</li>
+    </ul>
+
+    <h2>3. 금지되는 콘텐츠 및 행위 (무관용 원칙)</h2>
+    <p>아래에 해당하는 게시물·댓글은 사전 통지 없이 숨김·삭제되며 반복 또는 중대한 위반 시 이용이 정지됩니다.</p>
+    <ul>
+      <li><strong>허위·스팸·광고:</strong> 직접 방문하지 않은 장소 추천, 대가성 상업 홍보, 도배, 외부 연락처·오픈채팅 유도</li>
+      <li><strong>혐오·폭력·음란:</strong> 성별·인종·장애·종교 등에 대한 혐오·차별, 선정적·음란물, 폭력·자해 조장, 욕설·모욕·괴롭힘</li>
+      <li><strong>권리 침해 및 불법 행위:</strong> 타인의 사진·글 무단 도용(저작권 침해), 동의 없는 인물 사진 게시(초상권 침해), 명예훼손, 개인정보 유출, 불법 촬영물·청소년유해매체물 게시</li>
+      <li><strong>부정 보상 취득:</strong> 몽돌·요즘 명소 등극을 노린 하트·댓글 몰아주기, 다계정 어뷰징</li>
+    </ul>
+
+    <h2>4. 신고·차단·임시조치 및 24시간 검토</h2>
+    <ul>
+      <li><strong>즉시 차단:</strong> 추천 글·댓글·커플 친구의 ‘…’ 메뉴에서 상대 커플을 차단하면 해당 커플의 모든 글과 댓글이 내 화면에서 즉시 숨겨집니다(‘나 → 차단 목록’에서 해제 가능).</li>
+      <li><strong>신고 및 자동 숨김:</strong> 부적절한 글·댓글은 ‘…’ 메뉴에서 사유를 선택해 신고할 수 있습니다. 서로 다른 3개 커플이 신고하면 즉시 자동 숨김 처리됩니다.</li>
+      <li><strong>24시간 내 운영자 검토:</strong> 접수된 모든 신고와 자동 숨김 건은 운영자가 <strong>24시간 이내</strong>에 검토하여 삭제 또는 복구를 확정합니다.</li>
+      <li><strong>권리 침해 임시조치(정보통신망법 제44조의2):</strong> 명예훼손·초상권·저작권 침해 등 권리 침해를 받은 당사자는 <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>으로 침해 사실을 소명해 게시 중단(임시조치)을 요청할 수 있으며, 회사는 법령에 따라 지체 없이 필요한 조치를 취합니다.</li>
+    </ul>
+
+    <h2>5. 제재 기준 및 이의 제기</h2>
+    <ul>
+      <li>운영자에 의해 추천 글 삭제가 3회 확정되면 라운지 글·댓글 작성이 정지되며, 댓글 삭제가 3회 확정되면 댓글 작성이 정지됩니다. 중대한 불법·유해 행위는 1회 위반만으로도 즉시 이용 정지 또는 강제 탈퇴될 수 있습니다.</li>
+      <li>삭제가 확정된 게시물로 지급된 게시·요즘 명소 등극 보상 몽돌은 회수됩니다.</li>
+      <li>숨김·삭제·제재 조치에 이의가 있는 경우 앱 내 ‘나 → 문의하기’ 또는 <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>으로 사유를 보내 주시면 검토 후 회신해 드립니다.</li>
+    </ul>
   </div>
   <footer>
-    둘담(DULDAM) · 문의: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>
+    둘담(DULDAM) · 고객지원: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>
   </footer>
 </main>
 </body>

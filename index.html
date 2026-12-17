@@ -7,8 +7,8 @@
 <style>
 :root { --bg: #FDF8F3; --surface: #FFFFFF; --ink: #2C2420; --muted: #6B5E57; --accent: #E86F51; --border: #EFE5DC; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
-main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; word-break: keep-all; }
+main { max-width: 780px; margin: 0 auto; padding: 36px 20px 72px; }
 header { margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
 .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 20px; }
 .dot { width: 10px; height: 10px; border-radius: 999px; background: var(--accent); display: inline-block; }
@@ -18,14 +18,11 @@ nav a:hover, nav a.active { color: var(--accent); font-weight: 600; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
 .notice { background: #FFF4EC; border: 1px solid #F6D6C2; color: #7C3F23; border-radius: 12px; padding: 12px 16px; font-size: 14px; margin-bottom: 20px; }
 h1 { font-size: 26px; margin: 0 0 12px; line-height: 1.35; }
-h2 { font-size: 19px; margin: 28px 0 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+h2 { font-size: 19px; margin: 28px 0 10px; padding-top: 10px; border-top: 1px solid var(--border); }
 p, li { font-size: 15px; }
 ul, ol { padding-left: 20px; }
 a { color: var(--accent); }
-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
-th, td { border: 1px solid var(--border); padding: 10px; text-align: left; vertical-align: top; }
-th { background: #FAF3EC; font-weight: 600; }
-footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; line-height: 1.6; }
 </style>
 </head>
 <body>
@@ -35,28 +32,29 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: cen
     <nav>
       <a href="/" class="active">홈</a>
       <a href="/terms">이용약관</a>
+      <a href="/location-terms">위치기반서비스 약관</a>
       <a href="/privacy">개인정보처리방침</a>
       <a href="/community-guidelines">커뮤니티 가이드</a>
     </nav>
   </header>
   <div class="card">
-    
-  <h1>둘담 (DULDAM)</h1>
-  <p>둘이 담은 오늘이 오래도록 남도록 — 연인 둘이 일기를 나누고, 가고 싶은 곳을 모아 AI 데이트 코스를 만들고, 현장 미션으로 모은 몽돌로 둘만의 섬과 집을 꾸미는 커플 전용 모바일 앱이에요.</p>
-  <div class="notice">현재 정식 출시를 준비하고 있어요. 약관과 개인정보처리방침은 정식 출시 시 최종 확정본으로 갱신됩니다.</div>
-  <h2>안내 문서</h2>
-  <ul>
-    <li><a href="/terms">둘담 이용약관</a></li>
-    <li><a href="/privacy">둘담 개인정보처리방침</a> · <a href="/privacy#delete-account">계정 및 데이터 삭제 요청 안내</a></li>
-    <li><a href="/community-guidelines">둘담 라운지 커뮤니티 가이드</a></li>
-  </ul>
-  <h2>문의하기</h2>
-  <p>서비스 이용 문의, 신고·이의 제기, 계정 삭제 요청은 아래 이메일로 보내 주세요.</p>
-  <p><strong>이메일:</strong> <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a></p>
-
+    <h1>둘담 (DULDAM)</h1>
+    <p>둘이 담은 오늘이 오래도록 남도록 — 연인 두 사람이 일기를 나누고, 가고 싶은 곳을 모아 AI 데이트 코스를 만들고, 현장 미션으로 모은 몽돌로 둘만의 섬과 집을 꾸미는 커플 전용 모바일 앱이에요.</p>
+    <div class="notice"><strong>운영 안내:</strong> 본 약관·정책은 대한민국 개인정보보호법, 위치정보법, 전자상거래법, 정보통신망법 및 App Store·Google Play 심사 정책에 맞춰 작성되었습니다. 정식 출시 직전 사업자등록번호·통신판매업 신고번호·시행일만 추가 기입됩니다.</div>
+    <h2>약관 및 정책 문서</h2>
+    <ul>
+      <li><a href="/terms">둘담 서비스 이용약관</a> (가입, 커플 연결, 구독·환불, 미성년자 취소권, 출처 표기)</li>
+      <li><a href="/location-terms">위치기반서비스 이용약관</a> (미션 반경 판정, 주변 검색, 날씨 격자, 이용자 권리)</li>
+      <li><a href="/privacy">둘담 개인정보처리방침</a> (수집 항목, AI 미션 사진 검사, 국외 이전 고지, <a href="/privacy#delete-account">계정·데이터 삭제 요청</a>)</li>
+      <li><a href="/community-guidelines">둘담 라운지 커뮤니티 가이드</a> (금지 행위, 24시간 신고 처리, 차단·제재·이의제기)</li>
+    </ul>
+    <h2>문의 및 권리 행사</h2>
+    <p>서비스 이용 문의, 개인정보 열람·삭제·계정 탈퇴, 게시물 신고·이의제기는 아래 이메일로 접수해 주세요.</p>
+    <p><strong>고객지원 이메일:</strong> <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a></p>
   </div>
   <footer>
-    둘담(DULDAM) · 문의: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>
+    둘담(DULDAM) · 고객지원: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a><br>
+    날씨 자료 제공: 기상청(공공누리 제1유형) · 지도: 카카오맵 · 일부 테마 구역: © OpenStreetMap 기여자(ODbL)
   </footer>
 </main>
 </body>

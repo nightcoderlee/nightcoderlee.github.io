@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>위치기반서비스 이용약관 — 둘담(DULDAM)</title>
+<style>
+:root { --bg: #FDF8F3; --surface: #FFFFFF; --ink: #2C2420; --muted: #6B5E57; --accent: #E86F51; --border: #EFE5DC; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; word-break: keep-all; }
+main { max-width: 780px; margin: 0 auto; padding: 36px 20px 72px; }
+header { margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+.brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 20px; }
+.dot { width: 10px; height: 10px; border-radius: 999px; background: var(--accent); display: inline-block; }
+nav { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover, nav a.active { color: var(--accent); font-weight: 600; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
+.meta { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
+h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.35; }
+h2 { font-size: 18px; margin: 28px 0 10px; padding-top: 12px; border-top: 1px solid var(--border); }
+p, li { font-size: 15px; }
+ul, ol { padding-left: 20px; }
+a { color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+th, td { border: 1px solid var(--border); padding: 10px; text-align: left; vertical-align: top; }
+th { background: #FAF3EC; font-weight: 600; }
+footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; line-height: 1.6; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="/"><span class="dot"></span>둘담 (DULDAM)</a>
+    <nav>
+      <a href="/">홈</a>
+      <a href="/terms">이용약관</a>
+      <a href="/location-terms" class="active">위치기반서비스 약관</a>
+      <a href="/privacy">개인정보처리방침</a>
+      <a href="/community-guidelines">커뮤니티 가이드</a>
+    </nav>
+  </header>
+  <div class="card">
+    <h1>둘담 위치기반서비스 이용약관</h1>
+    <p class="meta">최종 개정일: 2026년 12월 17일 · 「위치정보의 보호 및 이용 등에 관한 법률」 제18조·제19조·제24조 준수</p>
+
+    <h2>제1조 (목적)</h2>
+    <p>이 약관은 둘담(DULDAM) 운영자(이하 ‘회사’)가 제공하는 위치기반서비스와 관련하여 회사와 개인위치정보주체(이하 ‘회원’) 간의 권리·의무 및 책임사항, 개인위치정보의 처리 및 보호에 관한 사항을 규정함을 목적으로 합니다.</p>
+
+    <h2>제2조 (위치기반서비스의 내용 및 요금)</h2>
+    <p>회사가 제공하는 위치기반서비스는 모두 무료(단, 별도 월 구독 대상 기능은 <a href="/terms">서비스 이용약관</a>에 따름)이며, 구체적 내용은 아래와 같습니다.</p>
+    <table>
+      <tr><th style="width: 24%;">서비스 명칭</th><th style="width: 44%;">서비스 내용</th><th style="width: 32%;">개인위치정보 보유 기간</th></tr>
+      <tr>
+        <td>현장·기념품 미션 반경 판정</td>
+        <td>회원이 여행 장소에서 미션 완료를 요청할 때 단말 GPS 좌표를 서버로 전송해 지정 반경(일반 150m 등) 내 위치 여부를 1회 판정</td>
+        <td><strong>서버 미저장·판정 즉시 파기.</strong> 오프라인 전송 실패 시 재전송용으로 회원 단말기 내부에만 미션당 1건 최대 7일 임시 보관 후 완료·로그아웃·탈퇴 시 즉시 삭제</td>
+      </tr>
+      <tr>
+        <td>내 주변 장소 검색</td>
+        <td>회원이 지도에서 ‘내 위치’를 선택해 주변 장소를 검색할 때 지도 중심 좌표를 중계하여 주변 장소 목록을 표시</td>
+        <td><strong>서버 미저장·응답 즉시 파기</strong></td>
+      </tr>
+      <tr>
+        <td>둘만의 섬 날씨 표시</td>
+        <td>회원이 이미 위치 권한을 허용한 경우 단말 내에서 약 5km 단위 기상청 격자 번호로 변환해 현재 강수·눈 날씨를 조회(미허용 시 서울 기준)</td>
+        <td><strong>원좌표 미전송·미저장.</strong> 격자별 30분 날씨 캐시만 공용 저장</td>
+      </tr>
+    </table>
+
+    <h2>제3조 (개인위치정보의 보유 목적·기간 및 파기 절차)</h2>
+    <ol>
+      <li>회사는 앱 사용 중 회원이 직접 해당 기능을 실행하고 단말 위치 권한을 허용한 경우에만 개인위치정보를 수집·이용하며, 백그라운드 위치 추적은 일절 수행하지 않습니다.</li>
+      <li>미션 반경 판정 및 주변 장소 검색을 위해 서버 메모리로 전송된 위도·경도 원좌표는 데이터베이스 및 애플리케이션 로그에 기록하지 않고 요청 처리 완료 즉시 메모리에서 파기합니다.</li>
+      <li>회원이 업로드하는 일기·미션·라운지 사진은 업로드 전 단말에서 크기 축소 및 재인코딩을 통해 EXIF 위치 메타데이터를 제거합니다.</li>
+      <li>회사는 「위치정보의 보호 및 이용 등에 관한 법률」(이하 ‘위치정보법’) 제16조 제2항에 따라 개인위치정보 수집·이용·제공사실 확인자료를 자동 기록·보존하는 경우 최소 6개월 이상 보관하며, 제3자에게 개인위치정보를 제공하지 않습니다.</li>
+    </ol>
+
+    <h2>제4조 (개인위치정보의 제3자 제공)</h2>
+    <p>회사는 회원의 동의 없이 개인위치정보를 제3자에게 제공하지 않습니다. 향후 제3자 제공 서비스가 추가되는 경우 제공받는 자 및 제공 목적을 사전에 고지하고 동의를 받으며, 제공 즉시 회원에게 통보합니다.</p>
+
+    <h2>제5조 (개인위치정보주체의 권리 및 행사 방법 — 위치정보법 제24조)</h2>
+    <ol>
+      <li>회원은 회사에 대하여 언제든지 다음 각 호의 권리를 행사할 수 있습니다.
+        <ul>
+          <li>개인위치정보를 이용한 위치기반서비스 제공에 대한 <strong>동의의 전부 또는 일부 철회</strong></li>
+          <li>개인위치정보의 수집·이용·제공에 대한 <strong>일시적인 중지 요구</strong></li>
+          <li>개인위치정보 수집·이용·제공사실 확인자료 및 제3자 제공 이유·내용에 대한 <strong>열람·고지 및 오류 정정 요구</strong></li>
+        </ul>
+      </li>
+      <li>회원은 단말기 설정(iOS: 설정 → 개인정보 보호 및 보안 → 위치 서비스 → 둘담 / Android: 설정 → 애플리케이션 → 둘담 → 권한 → 위치)에서 언제든지 위치 권한을 즉시 철회·중지할 수 있으며, 열람·정정·파기 요청은 <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>으로 접수할 수 있습니다.</li>
+      <li>회원이 동의를 철회한 경우 회사는 지체 없이 보유 중인 관련 개인위치정보 및 수집·이용·제공사실 확인자료를 파기합니다.</li>
+    </ol>
+
+    <h2>제6조 (법정대리인 및 8세 이하 아동 등의 보호의무자 권리)</h2>
+    <p>둘담은 만 14세 이상만 가입할 수 있는 서비스로서 만 14세 미만 아동 및 8세 이하 아동의 회원가입을 허용하지 않습니다. 다만, 위치정보법 제25조·제26조에 따라 법정대리인 또는 보호의무자가 권리 행사를 요청하는 경우 지체 없이 확인하여 계정 삭제 및 관련 정보 파기 등 필요한 조치를 취합니다.</p>
+
+    <h2>제7조 (위치정보관리책임자 및 사업자 정보)</h2>
+    <table>
+      <tr><th style="width: 32%;">항목</th><th>내용</th></tr>
+      <tr><td>위치기반서비스사업자</td><td>둘담 (DULDAM) · [정식 출시 전 사업자 등록 완료 시 상호·주소 기입]</td></tr>
+      <tr><td>위치정보관리책임자</td><td>둘담 개인정보·위치정보 보호책임자 (대표자)</td></tr>
+      <tr><td>문의 및 권리 행사 연락처</td><td><a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a></td></tr>
+    </table>
+
+    <h2>제8조 (손해배상 및 분쟁의 조정)</h2>
+    <ol>
+      <li>회사가 위치정보법 제15조 내지 제26조의 규정을 위반한 행위로 회원에게 손해가 발생한 경우 회원은 회사에 대하여 손해배상을 청구할 수 있습니다. 이 경우 회사는 고의 또는 과실이 없음을 입증하지 아니하면 책임을 면할 수 없습니다.</li>
+      <li>위치정보와 관련된 분쟁에 대하여 당사자 간 협의가 이루어지지 아니하거나 협의를 할 수 없는 경우에는 위치정보법 제28조에 따라 방송통신위원회에 재정을 신청하거나 「개인정보 보호법」 제43조에 따라 개인정보분쟁조정위원회(1833-6972, <a href="https://www.kopico.go.kr" target="_blank" rel="noopener">kopico.go.kr</a>)에 조정을 신청할 수 있습니다.</li>
+    </ol>
+  </div>
+  <footer>
+    둘담(DULDAM) · 고객지원: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>

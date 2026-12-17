@@ -7,8 +7,8 @@
 <style>
 :root { --bg: #FDF8F3; --surface: #FFFFFF; --ink: #2C2420; --muted: #6B5E57; --accent: #E86F51; --border: #EFE5DC; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
-main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; word-break: keep-all; }
+main { max-width: 780px; margin: 0 auto; padding: 36px 20px 72px; }
 header { margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
 .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 20px; }
 .dot { width: 10px; height: 10px; border-radius: 999px; background: var(--accent); display: inline-block; }
@@ -16,16 +16,17 @@ nav { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 14
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover, nav a.active { color: var(--accent); font-weight: 600; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; }
+.meta { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
 .notice { background: #FFF4EC; border: 1px solid #F6D6C2; color: #7C3F23; border-radius: 12px; padding: 12px 16px; font-size: 14px; margin-bottom: 20px; }
-h1 { font-size: 26px; margin: 0 0 12px; line-height: 1.35; }
-h2 { font-size: 19px; margin: 28px 0 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.35; }
+h2 { font-size: 18px; margin: 28px 0 10px; padding-top: 12px; border-top: 1px solid var(--border); }
 p, li { font-size: 15px; }
 ul, ol { padding-left: 20px; }
 a { color: var(--accent); }
 table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
 th, td { border: 1px solid var(--border); padding: 10px; text-align: left; vertical-align: top; }
 th { background: #FAF3EC; font-weight: 600; }
-footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; line-height: 1.6; }
 </style>
 </head>
 <body>
@@ -35,36 +36,124 @@ footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: cen
     <nav>
       <a href="/">홈</a>
       <a href="/terms" class="active">이용약관</a>
+      <a href="/location-terms">위치기반서비스 약관</a>
       <a href="/privacy">개인정보처리방침</a>
       <a href="/community-guidelines">커뮤니티 가이드</a>
     </nav>
   </header>
   <div class="card">
-    
-  <h1>둘담 이용약관</h1>
-  <div class="notice">정식 출시 전 준비본입니다. 사업자 정보·시행일·법률 검토 항목은 정식 출시 전 최종 확정본으로 갱신됩니다.</div>
-  <h2>1. 서비스 안내 및 문의</h2>
-  <p>둘담(DULDAM)은 연인 두 사람이 일기를 기록하고, 여행 코스를 계획하며, 현장 미션으로 모은 몽돌로 섬과 집을 꾸미고 라운지에서 장소를 추천하는 커플 전용 앱입니다.</p>
-  <ul>
-    <li>문의 이메일: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a></li>
-    <li>개인정보 처리: <a href="/privacy">개인정보처리방침</a> · 라운지 운영 기준: <a href="/community-guidelines">커뮤니티 가이드</a></li>
-  </ul>
-  <h2>2. 가입과 커플 연결</h2>
-  <p>만 14세 이상이 카카오 또는 iOS Apple 계정으로 가입할 수 있습니다. 두 사람이 각자 로그인한 뒤 초대코드로 연결하며, 한 계정은 한 번에 한 커플에만 속합니다. 연결한 두 사람은 공동 지갑과 섬을 함께 사용하며 일기는 ‘우리 둘만’과 ‘나만 보기’ 중 선택할 수 있습니다.</p>
-  <h2>3. 여행·미션과 출처</h2>
-  <p>AI 코스는 커플당 하루 5회·한 달 30회까지 요청할 수 있으며 제안 참고용이므로 실제 영업시간과 이동 경로는 직접 확인해 주세요. 현장 미션은 지정 반경 안에서 앱 카메라로 직접 촬영해 완료하며, 전송 실패 시 기기 보관함으로 최대 7일간 재전송할 수 있습니다.</p>
-  <p>지도·장소 정보는 카카오맵과 카카오 장소 검색을, 섬 날씨에는 기상청 단기예보 조회서비스(초단기실황)를, 일부 테마 구역 좌표에는 © OpenStreetMap 기여자(ODbL) 자료를 활용합니다.</p>
-  <h2>4. 몽돌과 광고</h2>
-  <p>몽돌은 섬과 집을 넓히고 꾸미는 앱 내 재화로 현금 구매·환전·외부 양도는 제공하지 않습니다. 무료 기간에는 배너·전면·라운지 광고가 표시될 수 있으며, 상점의 보상형 광고는 사용자가 직접 선택해 끝까지 시청하고 서버가 확인하면 커플당 하루 한 번 5몽돌이 지급됩니다.</p>
-  <h2>5. 무료 기간, 보기 전용 및 월 구독</h2>
-  <p>처음 연결한 날부터 한국 시간 기준 20일간 무료로 이용할 수 있으며 시작 시 결제 수단을 묻지 않고 자동 결제되지 않습니다. 무료 기간 종료 후 두 사람 모두 구독 중이 아니면 보기 전용으로 전환되어 기존 기록 열람·삭제·설정·연결 끊기·회원 탈퇴만 이용할 수 있습니다.</p>
-  <p>월 구독은 App Store 또는 Google Play 인앱 결제로 진행되며, 한 사람이 구독하면 연결된 두 사람 모두 광고(보상형 제외) 없이 전체 기능을 이용할 수 있습니다. 자동 갱신 해지는 결제한 사람이 해당 스토어의 구독 관리 화면에서 진행하며, 앱 삭제·연결 끊기·회원 탈퇴만으로 스토어 구독은 해지되지 않습니다.</p>
-  <h2>6. 연결 끊기와 회원 탈퇴</h2>
-  <p>연결 끊기 또는 회원 탈퇴 시 커플 기록은 즉시 접근이 중단되고 공개 글·댓글과 친구 관계가 정리되며, 30일 경과 후 정기 삭제됩니다. 자세한 내용은 <a href="/privacy#delete-account">계정 삭제 안내</a>를 확인해 주세요.</p>
+    <h1>둘담 서비스 이용약관</h1>
+    <p class="meta">최종 개정일: 2026년 12월 17일 · 시행일: 정식 출시일 확정 시 공지</p>
+    <div class="notice">정식 출시 직전 사업자 등록 및 통신판매업 신고 완료 시 하단 ‘사업자 정보’의 등록번호·신고번호·소재지를 기입하여 최종 시행합니다.</div>
 
+    <h2>제1조 (목적)</h2>
+    <p>이 약관은 둘담(DULDAM) 운영자(이하 ‘회사’)가 제공하는 커플 전용 모바일 애플리케이션 및 관련 제반 서비스(이하 ‘서비스’)의 이용과 관련하여 회사와 회원 간의 권리·의무, 책임사항, 유료 구독 및 기타 필요한 사항을 규정함을 목적으로 합니다.</p>
+
+    <h2>제2조 (용어의 정의)</h2>
+    <ol>
+      <li>‘회원’이란 이 약관 및 개인정보처리방침·위치기반서비스 이용약관에 명시적으로 동의하고 카카오 또는 Apple 계정을 통해 가입하여 서비스를 이용하는 자를 말합니다.</li>
+      <li>‘커플’이란 두 명의 회원이 초대코드를 통해 연결된 공동 이용 단위를 말하며, 한 회원은 동시에 하나의 커플에만 속할 수 있습니다.</li>
+      <li>‘몽돌’이란 일기 작성, 현장 미션 완료, 라운지 활동, 보상형 광고 시청 등 서비스 내 활동을 통해 무상으로 적립되고 섬·집 꾸미기 및 증축에 사용되는 앱 내 가상 재화를 말합니다.</li>
+      <li>‘월 구독’이란 App Store 또는 Google Play 인앱결제를 통해 매월 자동 갱신되는 유료 이용권을 말합니다.</li>
+      <li>‘게시물’이란 회원이 서비스(라운지 추천 글, 댓글, 사진 등)에 게시한 글·이미지·정보 일체를 말합니다.</li>
+    </ol>
+
+    <h2>제3조 (약관의 게시 및 개정)</h2>
+    <ol>
+      <li>회사는 이 약관의 내용을 회원이 쉽게 확인할 수 있도록 가입 화면, 앱 내 ‘나 → 안내 → 이용약관’ 및 웹사이트(<code>https://nightcoderlee.github.io/terms</code>)에 게시합니다.</li>
+      <li>회사는 「약관의 규제에 관한 법률」, 「전자상거래 등에서의 소비자보호에 관한 법률」(이하 ‘전자상거래법’), 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 등 관련 법령을 위배하지 않는 범위에서 이 약관을 개정할 수 있습니다.</li>
+      <li>약관을 개정할 경우 적용일자 및 개정 사유를 명시하여 적용일자 7일 전부터(회원에게 불리하거나 중요한 사항의 변경은 30일 전부터) 앱 내 공지 또는 웹사이트를 통해 공지하며, 불리한 변경의 경우 이메일 등 전자적 수단으로 개별 통지합니다.</li>
+      <li>회원이 개정약관 적용일까지 명시적으로 거부의사를 표시하지 않거나 서비스를 계속 이용하는 경우 개정약관에 동의한 것으로 보며, 동의하지 않는 회원은 회원 탈퇴를 통해 이용계약을 해지할 수 있습니다.</li>
+    </ol>
+
+    <h2>제4조 (회원가입 및 이용 자격)</h2>
+    <ol>
+      <li>서비스는 <strong>만 14세 이상</strong>의 이용자만 가입할 수 있습니다. 만 14세 미만 아동은 법정대리인 동의 여부와 관계없이 가입이 제한되며, 만 14세 미만으로 확인되는 경우 회사는 즉시 이용을 제한하고 계정을 삭제할 수 있습니다.</li>
+      <li>회원은 가입 시 만 14세 이상 확인, 이 약관, <a href="/location-terms">위치기반서비스 이용약관</a> 및 <a href="/privacy">개인정보처리방침</a>에 개별적·능동적으로 동의해야 합니다.</li>
+      <li>회원은 타인의 계정을 도용하거나 허위 정보를 등록할 수 없으며, 계정 관리 책임은 회원 본인에게 있습니다.</li>
+    </ol>
+
+    <h2>제5조 (서비스의 내용 및 외부 자료 출처)</h2>
+    <ol>
+      <li>회사는 커플 회원에게 다음 각 호의 기능을 제공합니다.
+        <ul>
+          <li>커플 공유 일기(‘우리 둘만’ / ‘나만 보기’ 공개 범위 선택) 및 캘린더·기념일</li>
+          <li>실시간 3D 우리 집(다층·옆방 증축 포함) 및 둘만의 섬 꾸미기, 캐릭터 의상·장식</li>
+          <li>장소 검색·찜, AI 데이트 코스 제안(커플당 일 5회·월 30회 한도) 및 현장·기념품 미션</li>
+          <li>공개 라운지 장소 추천 글·댓글, 커플 친구 방문, 요즘 명소 푸시 알림(선택)</li>
+        </ul>
+      </li>
+      <li><strong>AI 기능 안내 및 한계:</strong> AI 데이트 코스 및 미션 문구는 생성형 AI(Anthropic Claude)가 참고용으로 제안하는 정보이며, 실제 매장의 영업시간·휴무·가격·교통 상황과 다를 수 있으므로 방문 전 반드시 직접 확인해야 합니다. 현장·기념품 미션 사진은 경량 AI 모델로 미션 적합성을 자동 확인하며, 무관한 사진은 재촬영을 요청할 수 있습니다(동일 미션에서 2회 반려 후 3회차 제출은 예외 통과).</li>
+      <li><strong>외부 데이터 출처 표기:</strong>
+        <ul>
+          <li>지도 및 장소 검색: 카카오맵 · 카카오 로컬 API(주식회사 카카오)</li>
+          <li>섬 날씨 정보: 기상청 단기예보 조회서비스(초단기실황) — 본 서비스는 기상청에서 공공누리 제1유형(출처표시)으로 개방한 공공데이터를 이용하며, 해당 자료는 기상청 누리집(weather.go.kr) 및 공공데이터포털(data.go.kr)에서 무료로 내려받을 수 있습니다.</li>
+          <li>일부 테마 구역 경계 좌표: © OpenStreetMap 기여자(ODbL)</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>제6조 (몽돌 및 광고)</h2>
+    <ol>
+      <li>몽돌은 서비스 내 활동의 보상으로만 무상 지급되며, 현금 구매·현금 환전·타 계정 양도·상속·담보 제공이 불가합니다. 서비스 탈퇴, 커플 연결 해제 후 30일 경과 또는 서비스 종료 시 미사용 몽돌은 소멸합니다.</li>
+      <li>무료 이용 기간에는 화면 상단 배너, 라운지 네이티브 광고 및 전면 광고가 표시될 수 있으며, 월 구독이 활성화된 커플에게는 해당 광고가 표시되지 않습니다.</li>
+      <li>상점의 ‘광고 보고 몽돌 받기’(보상형 광고)는 회원이 직접 선택해 시청하는 기능으로, 구독 여부와 무관하게 이용할 수 있으며 끝까지 시청하고 서버 검증이 완료되면 커플당 1일 1회 5몽돌이 지급됩니다.</li>
+    </ol>
+
+    <h2>제7조 (무료 이용 기간 및 보기 전용 전환)</h2>
+    <ol>
+      <li>처음 커플을 연결한 날부터 대한민국 표준시(KST) 기준 <strong>20일간 무료 이용 기간</strong>이 제공됩니다. 무료 이용 기간 시작 시 결제 수단을 등록하지 않으며, <strong>무료 기간이 종료되어도 절대 자동으로 유료 전환되거나 결제되지 않습니다</strong>(전자상거래법 ‘숨은 갱신’ 금지 준수).</li>
+      <li>무료 이용 기간 종료 시 커플 중 누구도 월 구독 중이 아니면 서비스는 ‘보기 전용’ 상태로 전환됩니다. 보기 전용 상태에서는 기존 일기·섬·집·장소 열람, 기존 기록 삭제, 설정 변경, 커플 연결 끊기 및 회원 탈퇴만 가능하며, 새 기록 작성·꾸미기 저장·AI 코스·미션 등 쓰기 기능은 월 구독 시작 후 즉시 복원됩니다.</li>
+    </ol>
+
+    <h2>제8조 (월간 자동 갱신 구독, 해지 및 환불)</h2>
+    <ol>
+      <li>월 구독은 Apple App Store 또는 Google Play 인앱결제를 통해 회원이 가격·결제 주기·자동 갱신 조건을 직접 확인하고 결제에 명시적으로 동의한 경우에만 시작됩니다.</li>
+      <li><strong>커플 공유:</strong> 커플 중 한 사람만 월 구독을 결제해도 연결된 두 사람 모두 광고(보상형 제외) 없이 모든 기능을 이용할 수 있습니다. 두 사람이 중복 구독하지 않도록 앱 내 구독 화면에서 짝꿍의 구독 상태를 안내합니다.</li>
+      <li><strong>자동 갱신 및 해지:</strong> 월 구독은 현재 구독 기간 만료 <strong>24시간 전까지</strong> 해지하지 않으면 매 1개월마다 동일한 금액으로 자동 갱신되며, 갱신 시 결제한 회원의 스토어 계정으로 요금이 청구됩니다. 해지는 결제한 회원이 기기의 스토어 구독 관리(iOS: 설정 → Apple 계정 → 구독 / Android: Google Play → 결제 및 정기 결제) 또는 앱 내 ‘나 → 구독 → 구독 관리’에서 언제든 할 수 있으며, 해지 후에도 이미 결제된 이용 기간 만료일까지는 정상 이용할 수 있습니다.</li>
+      <li><strong>연결 끊기·탈퇴 시 귀속:</strong> 커플 연결을 끊거나 앱을 삭제·탈퇴하더라도 스토어 자동 갱신 구독은 자동으로 해지되지 않으며, 결제한 회원의 스토어 계정에 귀속됩니다. 반드시 결제한 스토어에서 직접 해지해야 추가 청구가 중단됩니다.</li>
+      <li><strong>청약철회 및 환불:</strong> 인앱결제 대금의 결제 취소·청약철회·환불은 전자상거래법 제17조 및 각 앱 마켓(Apple App Store / Google Play)의 환불 정책과 절차에 따릅니다. Apple App Store 결제는 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">Apple 문제 신고 페이지</a>에서, Google Play 결제는 Google Play 고객센터에서 직접 요청할 수 있습니다.</li>
+      <li><strong>구독 요금 변경:</strong> 구독 요금이 인상되는 경우 전자상거래법 및 스토어 정책에 따라 변경 적용 최소 30일 전 사전 고지하고 회원의 명시적 동의를 받으며, 동의하지 않는 경우 자동 갱신이 종료됩니다.</li>
+    </ol>
+
+    <h2>제9조 (미성년자의 유료 결제 및 법정대리인 취소권)</h2>
+    <ol>
+      <li>만 19세 미만의 미성년자 회원이 월 구독 등 유료 결제를 이용하고자 하는 경우 사전에 부모 등 법정대리인의 동의를 받아야 합니다.</li>
+      <li><strong>전자상거래법 제13조 제3항 및 민법 제5조에 따라, 법정대리인의 동의 없이 이루어진 미성년자의 유료 결제 계약은 미성년자 본인 또는 법정대리인이 취소할 수 있습니다.</strong> 다만, 미성년자가 법정대리인으로부터 처분을 허락받은 재산의 범위 내이거나 성인의 명의·결제수단을 도용하는 등 속임수로써 성년 또는 법정대리인의 동의가 있는 것으로 믿게 한 경우에는 관련 법령에 따라 취소가 제한될 수 있습니다.</li>
+    </ol>
+
+    <h2>제10조 (게시물의 관리, 저작권 및 금지 행위)</h2>
+    <ol>
+      <li>회원이 서비스에 게시한 글·사진의 저작권은 해당 회원에게 귀속됩니다. 다만, 공개 라운지에 게시된 콘텐츠는 서비스 내 노출·검색·운영을 위해 필요한 범위에서 회사에 무상·비독점적 이용권이 부여되며, 회원이 게시물을 삭제하거나 탈퇴 시 노출이 중단됩니다.</li>
+      <li>회원은 <a href="/community-guidelines">커뮤니티 가이드</a>를 준수해야 하며, 타인의 초상권·저작권·명예·개인정보를 침해하거나 허위·광고·혐오·음란·불법 정보를 게시해서는 안 됩니다.</li>
+      <li>서로 다른 3개 커플 이상의 신고가 접수된 공개 게시물·댓글은 즉시 임시 숨김 처리되며, 회사는 접수 후 <strong>24시간 이내</strong>에 검토하여 삭제 또는 복구를 결정합니다. 권리 침해 신고 및 이의제기는 앱 내 신고 기능 또는 <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>으로 접수할 수 있습니다.</li>
+    </ol>
+
+    <h2>제11조 (연결 끊기 및 회원 탈퇴)</h2>
+    <ol>
+      <li>회원은 언제든지 앱 내 ‘나 → 계정 → 커플 연결 끊기’ 또는 ‘회원 탈퇴’를 통해 이용계약을 해지할 수 있습니다.</li>
+      <li>탈퇴 시 본인 계정·닉네임·무료 기한 정보는 즉시 삭제되며, 커플 공동 기록(일기·사진·장소·코스·섬·집·가방·몽돌)은 즉시 접근이 차단되고 공개 게시물·친구 관계가 정리된 뒤 30일 경과 후 일괄 영구 삭제됩니다.</li>
+    </ol>
+
+    <h2>제12조 (서비스 중단, 책임 제한 및 준거법)</h2>
+    <ol>
+      <li>회사는 시스템 점검, 외부 API·클라우드 장애, 천재지변 등 불가피한 사유로 서비스를 일시 중단할 수 있으며, 회사의 고의 또는 중대한 과실이 없는 한 이로 인한 간접·특별 손해에 대하여 책임을 지지 않습니다.</li>
+      <li>이 약관은 대한민국 법령에 따라 해석되며, 서비스 이용과 관련하여 회사와 회원 간 분쟁이 발생할 경우 대한민국 민사소송법상 관할 법원에 소를 제기할 수 있습니다.</li>
+    </ol>
+
+    <h2>사업자 정보</h2>
+    <table>
+      <tr><th style="width: 32%;">항목</th><th>내용</th></tr>
+      <tr><td>서비스명</td><td>둘담 (DULDAM)</td></tr>
+      <tr><td>상호 / 대표자</td><td>[정식 출시 전 사업자 등록 완료 시 기입]</td></tr>
+      <tr><td>사업자등록번호</td><td>[정식 출시 전 사업자 등록 완료 시 기입]</td></tr>
+      <tr><td>통신판매업 신고번호</td><td>[정식 출시 전 통신판매업 신고 완료 시 기입]</td></tr>
+      <tr><td>사업장 주소</td><td>[정식 출시 전 사업자 등록 완료 시 기입]</td></tr>
+      <tr><td>고객지원 이메일</td><td><a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a></td></tr>
+    </table>
   </div>
   <footer>
-    둘담(DULDAM) · 문의: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>
+    둘담(DULDAM) · 고객지원: <a href="mailto:duldam.help@gmail.com">duldam.help@gmail.com</a>
   </footer>
 </main>
 </body>
